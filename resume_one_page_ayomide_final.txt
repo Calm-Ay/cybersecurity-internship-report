@@ -1,0 +1,42 @@
+RASAQ AYOMIDE
+Lagos, Nigeria | +234 7013144831 | ayomiderasq6@gmail.com | linkedin.com/in/RasaqAyomide | github.com/Calm-Ay
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with hands-on experience in penetration testing, vulnerability assessment, and security automation across web applications, APIs, networks, and Active Directory environments. Skilled in Python and Bash for automating testing workflows, validating vulnerabilities, and producing remediation-focused reports. Currently building practical projects in web, API, and cloud security.
+
+CORE SKILLS
+Web Application Security • API Security • Network Penetration Testing • Vulnerability Assessment • Active Directory Testing • Secure Coding • Security Controls • Python • Bash • Burp Suite • OWASP ZAP • Metasploit • Caido • Wireshark • OWASP Top 10 • OWASP API Top 10 • MITRE ATT&CK
+
+EXPERIENCE
+Cybersecurity Analyst — Hands-on Labs & Enterprise Simulation | March 2024 – Present
+• Conducted 10+ security assessments across web applications, APIs, networks, and Active Directory environments using manual and automated testing techniques.
+• Performed reconnaissance, vulnerability validation, and wireless assessment support in enterprise-style testing scenarios.
+• Automated scanning and repetitive testing workflows with Python and Bash, improving efficiency and consistency in security reporting.
+• Produced clear, remediation-focused findings and technical documentation for identified vulnerabilities.
+
+Cybersecurity Tutor — Nithub, University of Lagos | February 2026 – Present
+• Facilitated a cybersecurity bootcamp for 20+ beginners covering networking, operating systems, and foundational security concepts.
+• Delivered hands-on labs in SIEM basics, log analysis, and defensive security using TryHackMe.
+• Supported learners preparing for the ISC2 Certified in Cybersecurity (CC) exam and related entry-level certifications.
+
+PROJECTS
+HeaderHound | Python, Web Security
+• Built a lightweight Python scanner for HTTP headers and common web misconfigurations to support reconnaissance and security testing.
+• Designed to identify missing or weak security headers during early-stage assessments.
+
+API Security Assessment (VulnBank) | Python, Burp Suite, OWASP API Top 10 | November 2025
+• Conducted a full API penetration test using the OWASP API Top 10 methodology.
+• Identified broken authentication, authorization flaws, data exposure risks, and rate-limit bypass issues.
+• Developed proof-of-concept validation steps and documented practical remediation recommendations.
+
+EDUCATION
+B.Sc. Industrial Chemistry — University of Lagos | January 2022 – January 2028
+CGPA: 4.63/5.00
+
+CERTIFICATIONS
+ISC2 Certified in Cybersecurity (CC) • eJPT • API Penetration Testing (APIsec University) • Junior Cybersecurity Analyst (Cisco) • CompTIA Security+ (InfoSec) • CompTIA Linux+ (InfoSec)
+
+LEADERSHIP
+Cybersecurity Ecosystem Lead — Nithub Unilag | January 2026 – Present
+• Led a hybrid 2-month cybersecurity program for 75+ students using Cisco Junior Analyst and TryHackMe learning paths.
+• Delivered cybersecurity awareness sessions on phishing, password security, and safe digital practices.
