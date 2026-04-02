@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT="/home/calmay/.openclaw/workspace"
+cd "$ROOT"
+exec python3 "$ROOT/skills/moochmaniac-tavily-search/scripts/search.py" "$@"

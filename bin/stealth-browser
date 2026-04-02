@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT="/home/calmay/.openclaw/workspace"
+VENV="$ROOT/.venvs/stealth-browser/bin/python"
+SCRIPT="$ROOT/skills/stealth-browser/scripts/stealth_session.py"
+exec "$VENV" "$SCRIPT" --backend drission "$@"
