@@ -12,23 +12,47 @@
 
 ## Practical Checklist
 
-- [ ] Confirm firewall is enabled
+- [x] Confirm firewall is enabled
 - [ ] Confirm router/admin/default passwords have been changed where applicable
 - [ ] Confirm Wi‑Fi encryption is WPA2 or WPA3
-- [ ] Capture traffic in Wireshark
-- [ ] Identify DNS traffic
-- [ ] Identify HTTP or HTTPS traffic
-- [ ] Identify at least one other protocol (ARP, ICMP, DHCP, etc.)
-- [ ] Note any unusual traffic if present
+- [x] Capture traffic in Wireshark
+- [x] Identify DNS traffic
+- [x] Identify HTTP or HTTPS traffic
+- [x] Identify at least one other protocol (ARP, ICMP, DHCP, etc.)
+- [x] Note any unusual traffic if present
+
+## Observed Results
+
+- Firewall was initially inactive.
+- UFW was enabled successfully.
+- Firewall was confirmed active and enabled on system startup.
+- Wireshark capture was performed on the `wlan0` interface.
+- DNS traffic was observed.
+- TLS traffic was observed.
+- ICMP traffic was observed.
+- No unusual or suspicious traffic was identified during the capture period.
 
 ## Evidence to Collect
 
-- Screenshot of firewall status
-- Screenshot of secure Wi‑Fi configuration if available
-- Screenshot of Wireshark capture overview
+- Screenshot of firewall inactive status
+- Screenshot showing firewall enabled/active
+- Screenshot of `ufw status verbose` after enablement if available
+- Screenshot of Wireshark capture overview on `wlan0`
 - Screenshot of filtered DNS traffic
-- Screenshot of filtered HTTP/HTTPS traffic
-- Notes on suspicious or unusual traffic
+- Screenshot of filtered TLS traffic
+- Screenshot of filtered ICMP traffic
+- Optional screenshot of secure Wi‑Fi configuration if available
+- Note on WPA2/WPA3 and password/default-password security if not directly verified by screenshot
+
+## Report Notes
+
+### Secure configuration note
+
+The review noted the importance of using WPA2 or WPA3 wireless encryption to help protect data transmitted over the network and reduce the risk of unauthorized access. It also highlighted the importance of changing default administrative passwords on network devices, since default credentials are widely known and can be easily exploited by attackers.
+
+### Traffic analysis note
+
+Network traffic was captured using Wireshark on the `wlan0` interface during normal browsing activity. DNS traffic showed domain name resolution, TLS traffic showed encrypted web communication, and ICMP traffic reflected basic diagnostic or reachability traffic. No suspicious traffic was observed during the monitoring period.
 
 ## Reflection Prompts
 

@@ -16,32 +16,71 @@ To understand the basics of network security by researching common network threa
 
 **Tools and methods used**
 
-- Windows Defender Firewall or equivalent firewall protection
+- UFW firewall on Parrot OS
 - Wireshark
-- Home network or local lab environment
+- Local wireless network environment
 - Research on network threats and security best practices
 
 **Steps taken to complete the task**
 
 1. Researched common network threats such as viruses, worms, trojans, and phishing attacks.
 2. Studied basic security concepts including firewalls, encryption, and secure network configurations.
-3. Reviewed the security configuration of the local network environment.
-4. Enabled and verified firewall protection.
-5. Confirmed secure settings such as strong passwords and wireless encryption.
-6. Captured and analyzed network traffic using Wireshark.
-7. Identified common traffic types such as DNS, HTTP/HTTPS, ARP, and ICMP where available.
-8. Reflected on the importance of security best practices and possible improvements for larger networks.
+3. Reviewed the security configuration of the local system and network environment.
+4. Checked the firewall status and found that the firewall was initially inactive.
+5. Enabled UFW and verified that the firewall became active and enabled on system startup.
+6. Considered the importance of secure Wi-Fi encryption such as WPA2 or WPA3 and the need to avoid default administrative passwords on network devices.
+7. Captured and analyzed network traffic using Wireshark on the `wlan0` interface.
+8. Identified DNS, TLS, and ICMP traffic during normal browsing and connectivity activity.
+9. Reviewed the captured traffic to determine whether any unusual or suspicious patterns were present.
+10. Reflected on the importance of security best practices and possible improvements for larger networks.
 
 **Challenges faced and how they were overcome**
 
-- Distinguishing between normal and suspicious traffic in Wireshark was initially challenging. This was addressed by learning the purpose of common protocols and comparing observed traffic patterns.
-- Translating theoretical threats into practical defensive steps required careful observation of the local network environment and security settings.
+One challenge during this task was understanding how to distinguish between different protocol types in Wireshark and determine whether the traffic was normal or suspicious. This was addressed by applying display filters for common protocols such as DNS, TLS, and ICMP and then reviewing the meaning of each protocol in the context of normal browsing activity.
+
+Another challenge was translating general security concepts into practical defensive actions. This was overcome by checking the current firewall status, enabling the firewall, and relating secure configuration concepts to the local network environment.
 
 **Results and outcomes**
 
 - Developed a clearer understanding of major network threats.
 - Verified that basic network protection measures improve the security posture of a small environment.
+- Successfully enabled a previously inactive firewall and confirmed that it was active and enabled on startup.
 - Gained experience using Wireshark to inspect and interpret live network traffic.
+- Observed DNS, TLS, and ICMP traffic and confirmed that no suspicious traffic was identified during the capture period.
+
+**Summary of researched network threats**
+
+Network threats come in different forms and affect systems in different ways. A **virus** is malicious code that attaches itself to legitimate files or programs and spreads when those files are executed. A **worm** is a self-replicating type of malware that spreads across networks without requiring user interaction. A **trojan** is malicious software disguised as something legitimate in order to trick users into installing it. **Phishing** is a social engineering attack that attempts to steal sensitive information such as passwords or financial data by pretending to be a trusted source.
+
+**Basic security concepts studied**
+
+A **firewall** is a security control that filters network traffic and helps block unauthorized access. **Encryption** protects data by making it unreadable to unauthorized parties; in network use, this helps protect data in transit. **Secure network configuration** includes practices such as changing default passwords, using strong unique credentials, enabling modern wireless encryption, and reducing unnecessary exposure of services.
+
+**Security measures implemented and why**
+
+During the initial review, the system firewall was found to be inactive. To improve host security, UFW was enabled. After enabling it, the system confirmed that the firewall was active and configured to start automatically on boot. This basic security measure helps reduce unauthorized access and improves the overall protection of the host system.
+
+Secure configuration practices were also considered as part of the task. The review noted the importance of using WPA2 or WPA3 wireless encryption to protect Wi-Fi communications and the importance of changing default administrative passwords on network devices. Default credentials are widely known and can be easily exploited by attackers, so replacing them with stronger unique passwords significantly improves security.
+
+**Network traffic monitoring and findings**
+
+Network traffic was captured using Wireshark on the `wlan0` wireless network interface. During the capture, normal user activity such as web browsing was performed in order to generate observable network traffic.
+
+The captured traffic included **DNS**, **TLS**, and **ICMP** packets. DNS traffic showed the system resolving domain names into IP addresses before connecting to web services. TLS traffic indicated that web communications were encrypted, which is an important security measure for protecting data in transit. ICMP traffic was also observed and was consistent with normal network diagnostic or reachability behavior.
+
+No suspicious or clearly malicious traffic was identified during the observation period. This suggests that the captured traffic represented normal network behavior. Understanding this baseline is important because it helps security practitioners recognize unusual traffic patterns that may indicate threats in more advanced scenarios.
+
+**How the implemented measures help protect the network**
+
+The implemented security measures help reduce the likelihood of unauthorized access and improve the safety of the network environment. Enabling the firewall adds host-based filtering that can block unwanted inbound connections. Secure wireless encryption such as WPA2 or WPA3 helps prevent unauthorized users from easily intercepting or joining the network. Monitoring traffic with Wireshark provides visibility into how devices communicate, making it easier to identify both normal behavior and possible anomalies. Together, these measures form a basic but important foundation for network security.
+
+**Additional security measures for a larger network**
+
+In a larger and more complex network, additional protections would be necessary. These may include intrusion detection and prevention systems, network segmentation, centralized logging, multi-factor authentication, endpoint protection, access control policies, regular patch management, and continuous monitoring. Larger environments require layered security controls because they have more users, devices, services, and attack surfaces.
+
+**Educating others about network security**
+
+To educate others about the importance of network security in everyday use, I would focus on simple and practical advice. I would encourage people to use strong unique passwords, enable firewalls, keep software updated, avoid suspicious links and emails, and use secure Wi-Fi encryption. I would explain that many cyber threats succeed because basic precautions are ignored, so small security habits can make a major difference in protecting personal and organizational data.
 
 ### 2.2 Task 2: Introduction to Web Application Security
 
