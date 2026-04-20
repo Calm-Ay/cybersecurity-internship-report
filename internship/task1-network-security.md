@@ -26,7 +26,7 @@
 - Firewall was initially inactive.
 - UFW was enabled successfully.
 - Firewall was confirmed active and enabled on system startup.
-- Wireshark capture was performed on the `wlan0` interface.
+- Wireshark capture was performed on the `wlo1` interface.
 - DNS traffic was observed.
 - TLS traffic was observed.
 - ICMP traffic was observed.
@@ -37,7 +37,7 @@
 - Screenshot of firewall inactive status
 - Screenshot showing firewall enabled/active
 - Screenshot of `ufw status verbose` after enablement if available
-- Screenshot of Wireshark capture overview on `wlan0`
+- Screenshot of Wireshark capture overview on `wlo1`
 - Screenshot of filtered DNS traffic
 - Screenshot of filtered TLS traffic
 - Screenshot of filtered ICMP traffic
@@ -52,7 +52,18 @@ The review noted the importance of using WPA2 or WPA3 wireless encryption to hel
 
 ### Traffic analysis note
 
-Network traffic was captured using Wireshark on the `wlan0` interface during normal browsing activity. DNS traffic showed domain name resolution, TLS traffic showed encrypted web communication, and ICMP traffic reflected basic diagnostic or reachability traffic. No suspicious traffic was observed during the monitoring period.
+Network traffic was captured using Wireshark on the `wlo1` interface during normal browsing activity. DNS traffic showed domain name resolution, TLS traffic showed encrypted web communication, and ICMP traffic reflected basic diagnostic or reachability traffic. No suspicious traffic was observed during the monitoring period.
+
+## Screenshot Mapping
+
+- `photo_5994739804018511228_y.jpg` → Firewall enabled successfully
+- `photo_5994739804018511229_y.jpg` → Wireshark interface selection / capture setup
+- `photo_5994739804018511230_y.jpg` → General packet capture overview
+- `photo_5994739804018511232_y.jpg` → DNS filter results
+- `photo_5994739804018511233_y.jpg` → TLS filter results
+- `photo_5994739804018511234_y.jpg` → ICMP filter results
+- `photo_5994739804018511235_y.jpg` → Optional ping evidence supporting ICMP generation
+- `photo_5994739804018511231_y.jpg` → Optional extra overview/supporting evidence
 
 ## Reflection Prompts
 

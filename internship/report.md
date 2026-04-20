@@ -29,7 +29,7 @@ To understand the basics of network security by researching common network threa
 4. Checked the firewall status and found that the firewall was initially inactive.
 5. Enabled UFW and verified that the firewall became active and enabled on system startup.
 6. Considered the importance of secure Wi-Fi encryption such as WPA2 or WPA3 and the need to avoid default administrative passwords on network devices.
-7. Captured and analyzed network traffic using Wireshark on the `wlan0` interface.
+7. Captured and analyzed network traffic using Wireshark on the `wlo1` interface.
 8. Identified DNS, TLS, and ICMP traffic during normal browsing and connectivity activity.
 9. Reviewed the captured traffic to determine whether any unusual or suspicious patterns were present.
 10. Reflected on the importance of security best practices and possible improvements for larger networks.
@@ -64,7 +64,17 @@ Secure configuration practices were also considered as part of the task. The rev
 
 **Network traffic monitoring and findings**
 
-Network traffic was captured using Wireshark on the `wlan0` wireless network interface. During the capture, normal user activity such as web browsing was performed in order to generate observable network traffic.
+Network traffic was captured using Wireshark on the `wlo1` wireless network interface. During the capture, normal user activity such as web browsing was performed in order to generate observable network traffic.
+
+**Figures referenced in this section**
+
+- **Figure 1:** UFW firewall enabled successfully on the Parrot OS system.
+- **Figure 2:** Wireshark interface selection screen showing the wireless interface used for packet capture.
+- **Figure 3:** General Wireshark packet capture on the wireless interface showing multiple protocol types during normal browsing activity.
+- **Figure 4:** DNS traffic observed in Wireshark, showing domain name queries and responses during browsing activity.
+- **Figure 5:** TLS traffic observed in Wireshark, showing encrypted communication between the local system and remote services.
+- **Figure 6:** ICMP traffic observed in Wireshark, including echo request and echo reply packets used for connectivity testing.
+- **Figure 7 (optional):** Ping command used to generate ICMP traffic for capture and analysis in Wireshark.
 
 The captured traffic included **DNS**, **TLS**, and **ICMP** packets. DNS traffic showed the system resolving domain names into IP addresses before connecting to web services. TLS traffic indicated that web communications were encrypted, which is an important security measure for protecting data in transit. ICMP traffic was also observed and was consistent with normal network diagnostic or reachability behavior.
 
