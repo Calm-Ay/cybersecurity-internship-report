@@ -68,13 +68,33 @@ Network traffic was captured using Wireshark on the `wlo1` wireless network inte
 
 **Figures referenced in this section**
 
-- **Figure 1:** UFW firewall enabled successfully on the Parrot OS system.
-- **Figure 2:** Wireshark interface selection screen showing the wireless interface used for packet capture.
-- **Figure 3:** General Wireshark packet capture on the wireless interface showing multiple protocol types during normal browsing activity.
-- **Figure 4:** DNS traffic observed in Wireshark, showing domain name queries and responses during browsing activity.
-- **Figure 5:** TLS traffic observed in Wireshark, showing encrypted communication between the local system and remote services.
-- **Figure 6:** ICMP traffic observed in Wireshark, including echo request and echo reply packets used for connectivity testing.
-- **Figure 7 (optional):** Ping command used to generate ICMP traffic for capture and analysis in Wireshark.
+**Figure 1: UFW firewall enabled successfully on the Parrot OS system.**
+
+![Figure 1: UFW firewall enabled successfully on the Parrot OS system.](screenshots/task1-firewall-enabled.jpg)
+
+**Figure 2: Wireshark interface selection screen showing the wireless interface used for packet capture.**
+
+![Figure 2: Wireshark interface selection screen showing the wireless interface used for packet capture.](screenshots/task1-wireshark-interface.jpg)
+
+**Figure 3: General Wireshark packet capture on the wireless interface showing multiple protocol types during normal browsing activity.**
+
+![Figure 3: General Wireshark packet capture on the wireless interface showing multiple protocol types during normal browsing activity.](screenshots/task1-wireshark-overview.jpg)
+
+**Figure 4: DNS traffic observed in Wireshark, showing domain name queries and responses during browsing activity.**
+
+![Figure 4: DNS traffic observed in Wireshark, showing domain name queries and responses during browsing activity.](screenshots/task1-dns.jpg)
+
+**Figure 5: TLS traffic observed in Wireshark, showing encrypted communication between the local system and remote services.**
+
+![Figure 5: TLS traffic observed in Wireshark, showing encrypted communication between the local system and remote services.](screenshots/task1-tls.jpg)
+
+**Figure 6: ICMP traffic observed in Wireshark, including echo request and echo reply packets used for connectivity testing.**
+
+![Figure 6: ICMP traffic observed in Wireshark, including echo request and echo reply packets used for connectivity testing.](screenshots/task1-icmp.jpg)
+
+**Figure 7 (optional): Ping command used to generate ICMP traffic for capture and analysis in Wireshark.**
+
+![Figure 7: Ping command used to generate ICMP traffic for capture and analysis in Wireshark.](screenshots/task1-ping-support.jpg)
 
 The captured traffic included **DNS**, **TLS**, and **ICMP** packets. DNS traffic showed the system resolving domain names into IP addresses before connecting to web services. TLS traffic indicated that web communications were encrypted, which is an important security measure for protecting data in transit. ICMP traffic was also observed and was consistent with normal network diagnostic or reachability behavior.
 
