@@ -156,37 +156,41 @@ OWASP ZAP helped support this analysis by showing the HTTP messages associated w
 
 **Figures referenced in this section**
 
-**Figure 8: OWASP ZAP showing the WebGoat target and captured traffic during testing.**
+**Figure 8: WebGoat application running locally and ready for testing.**
 
-![Figure 8: OWASP ZAP showing the WebGoat target and captured traffic during testing.](screenshots/task2-zap-overview.jpg)
+![Figure 8: WebGoat application running locally and ready for testing.](screenshots/task2-webgoat-home.jpg)
 
-**Figure 9: WebGoat SQL Injection reference or guidance page used during the lesson.**
+**Figure 9: OWASP ZAP showing the WebGoat target and captured traffic during testing.**
 
-![Figure 9: WebGoat SQL Injection reference or guidance page used during the lesson.](screenshots/task2-sql-reference.jpg)
+![Figure 9: OWASP ZAP showing the WebGoat target and captured traffic during testing.](screenshots/task2-zap-target.jpg)
 
-**Figure 10: WebGoat SQL Injection lesson interface used to test unsafe input handling.**
+**Figure 10: WebGoat SQL Injection reference or guidance page used during the lesson.**
 
-![Figure 10: WebGoat SQL Injection lesson interface used to test unsafe input handling.](screenshots/task2-sql-lesson.jpg)
+![Figure 10: WebGoat SQL Injection reference or guidance page used during the lesson.](screenshots/task2-sql-reference.jpg)
 
-**Figure 11: SQL Injection payload or login-bypass style input demonstrated in the lab environment.**
+**Figure 11: WebGoat SQL Injection lesson interface used to test unsafe input handling.**
 
-![Figure 11: SQL Injection payload or login-bypass style input demonstrated in the lab environment.](screenshots/task2-sql-payload.jpg)
+![Figure 11: WebGoat SQL Injection lesson interface used to test unsafe input handling.](screenshots/task2-sql-lesson.jpg)
 
-**Figure 12: WebGoat Cross-Site Scripting lesson showing user-controlled input used for XSS testing.**
+**Figure 12: SQL Injection payload or login-bypass style input demonstrated in the lab environment.**
 
-![Figure 12: WebGoat Cross-Site Scripting lesson showing user-controlled input used for XSS testing.](screenshots/task2-xss-input.jpg)
+![Figure 12: SQL Injection payload or login-bypass style input demonstrated in the lab environment.](screenshots/task2-sql-payload.jpg)
 
-**Figure 13: OWASP ZAP response view providing evidence related to the XSS lesson interaction.**
+**Figure 13: WebGoat Cross-Site Scripting lesson showing user-controlled input used for XSS testing.**
 
-![Figure 13: OWASP ZAP response view providing evidence related to the XSS lesson interaction.](screenshots/task2-xss-zap-evidence.jpg)
+![Figure 13: WebGoat Cross-Site Scripting lesson showing user-controlled input used for XSS testing.](screenshots/task2-xss-input.jpg)
 
-**Figure 14: WebGoat Cross-Site Request Forgery lesson page used during CSRF testing.**
+**Figure 14: OWASP ZAP response view providing evidence related to the XSS lesson interaction.**
 
-![Figure 14: WebGoat Cross-Site Request Forgery lesson page used during CSRF testing.](screenshots/task2-csrf-lesson.jpg)
+![Figure 14: OWASP ZAP response view providing evidence related to the XSS lesson interaction.](screenshots/task2-xss-zap-evidence.jpg)
 
-**Figure 15: Forged HTML form example used to demonstrate the CSRF concept in the lab environment.**
+**Figure 15: WebGoat Cross-Site Request Forgery lesson page used during CSRF testing.**
 
-![Figure 15: Forged HTML form example used to demonstrate the CSRF concept in the lab environment.](screenshots/task2-csrf-form.jpg)
+![Figure 15: WebGoat Cross-Site Request Forgery lesson page used during CSRF testing.](screenshots/task2-csrf-lesson.jpg)
+
+**Figure 16: Forged HTML form example used to demonstrate the CSRF concept in the lab environment.**
+
+![Figure 16: Forged HTML form example used to demonstrate the CSRF concept in the lab environment.](screenshots/task2-csrf-form.jpg)
 
 **Results and outcomes**
 
@@ -234,17 +238,13 @@ This task showed that professional growth in cybersecurity is not limited to tec
 
 **Figures referenced in this section**
 
-**Figure 8: Redynox LinkedIn company page followed successfully.**
+**Figure 17: Redynox LinkedIn company page followed successfully.**
 
-![Figure 8: Redynox LinkedIn company page followed successfully.](screenshots/task3-redynox-followed.jpg)
+![Figure 17: Redynox LinkedIn company page followed successfully.](screenshots/task3-redynox-followed.jpg)
 
-**Figure 9: Personalized LinkedIn post about the internship experience.**
+**Figure 18: Personalized LinkedIn post about the internship experience.**
 
-![Figure 9: Personalized LinkedIn post about the internship experience.](screenshots/task3-internship-post.jpg)
-
-**Figure 10: LinkedIn post discussing the importance of cybersecurity and mentioning Redynox.**
-
-![Figure 10: LinkedIn post discussing the importance of cybersecurity and mentioning Redynox.](screenshots/task3-cybersecurity-post.jpg)
+![Figure 18: Personalized LinkedIn post about the internship experience.](screenshots/task3-internship-post.jpg)
 
 ## 3. Conclusion
 
