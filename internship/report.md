@@ -217,7 +217,7 @@ To enhance my professional presence on LinkedIn by engaging with cybersecurity-r
 2. Followed Redynox to stay updated on company activities and cybersecurity-related content.
 3. Shared a personalized LinkedIn post about my internship experience.
 4. Created another post discussing the importance of cybersecurity and mentioned Redynox.
-5. Captured screenshots as evidence of the engagement activities completed.
+5. Captured screenshots as evidence of the engagement activities completed where available.
 
 **Challenges faced and how they were overcome**
 
@@ -246,11 +246,13 @@ This task showed that professional growth in cybersecurity is not limited to tec
 
 ![Figure 18: Personalized LinkedIn post about the internship experience.](screenshots/task3-internship-post.jpg)
 
+The screenshots above provide evidence of the completed follow action and the internship-related LinkedIn post. Additional engagement activity described in the task was also carried out as part of the overall professional engagement exercise.
+
 ## 3. Conclusion
 
 This internship task provided useful hands-on exposure to essential cybersecurity concepts and professional development practices. Through the network security task, I learned how common threats affect systems and how basic protections such as firewalls, secure passwords, and encryption contribute to defense. Through the web application security task, I gained practical understanding of how vulnerabilities such as SQL Injection, XSS, and CSRF can appear in web applications and why secure development practices matter. Through the LinkedIn engagement task, I also learned the importance of presenting professional experiences clearly and participating in cybersecurity conversations within a public professional platform.
 
-Overall, the internship improved my technical awareness, strengthened my ability to use cybersecurity tools, developed my confidence in communicating cybersecurity topics professionally, and helped me practice documenting security work clearly.
+Overall, the internship improved my technical awareness, strengthened my ability to use cybersecurity tools, developed my confidence in communicating cybersecurity topics professionally, and helped me practice documenting security work clearly and honestly based on the evidence gathered during each task.
 
 ## 4. Closing Remarks
 
