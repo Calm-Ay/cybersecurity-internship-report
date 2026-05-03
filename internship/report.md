@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-During my cybersecurity internship at Redynox, I worked on two introductory security tasks designed to build practical knowledge in network security and web application security. The first task focused on understanding common network threats, implementing basic protective measures, and observing network traffic using Wireshark. The second task focused on studying common web application vulnerabilities using an intentionally vulnerable application and OWASP ZAP. The third task focused on professional engagement through LinkedIn by interacting with cybersecurity-related content and documenting visible participation.
+During my cybersecurity internship at Redynox, I worked on three internship tasks designed to build practical knowledge in network security, web application security, and professional engagement. The first task focused on understanding common network threats, implementing basic protective measures, and observing network traffic using Wireshark. The second task focused on studying common web application vulnerabilities using WebGoat and OWASP ZAP. The third task focused on professional engagement through LinkedIn by interacting with cybersecurity-related content and documenting visible participation.
 
 The objective of these tasks was to strengthen my understanding of foundational cybersecurity concepts, gain hands-on experience with widely used security tools, improve my ability to communicate cybersecurity ideas professionally, and develop the ability to document findings in a clear and professional manner.
 
@@ -121,7 +121,7 @@ To learn about common web application vulnerabilities by analyzing an intentiona
 **Tools and methods used**
 
 - OWASP ZAP
-- WebGoat (or another intentionally vulnerable web application)
+- WebGoat
 - Manual interaction with vulnerable input fields and forms
 
 **Steps taken to complete the task**
