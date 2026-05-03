@@ -143,12 +143,13 @@ To learn about common web application vulnerabilities by analyzing an intentiona
 
 The vulnerable application was accessed locally through WebGoat and reviewed using OWASP ZAP. ZAP provided visibility into the target structure, requests, and responses generated while interacting with the lessons. This made it easier to observe how insecure input handling and weak request validation could expose applications to attack.
 
-Examples related to **Cross-Site Scripting (XSS)** and **Cross-Site Request Forgery (CSRF)** were clearly demonstrated during the lab. In the XSS lesson, input supplied through the application was reflected or stored in a way that allowed script-related behavior to be tested, showing how untrusted input can affect other users or the application interface if it is not properly sanitized or encoded. In the CSRF lesson, the exercise demonstrated how a forged request or automatically submitted form could cause an authenticated user’s browser to perform an action without the user intentionally approving it.
+Examples related to **SQL Injection**, **Cross-Site Scripting (XSS)**, and **Cross-Site Request Forgery (CSRF)** were demonstrated during the lab. In the SQL Injection lesson, the exercise showed how unsafe handling of user-supplied input in authentication or query contexts can allow an attacker to interfere with database logic. This highlights the risk of building database queries directly from untrusted input. In the XSS lesson, input supplied through the application was reflected or stored in a way that allowed script-related behavior to be tested, showing how untrusted input can affect other users or the application interface if it is not properly sanitized or encoded. In the CSRF lesson, the exercise demonstrated how a forged request or automatically submitted form could cause an authenticated user’s browser to perform an action without the user intentionally approving it.
 
 OWASP ZAP helped support this analysis by showing the HTTP messages associated with the testing process. Reviewing the request and response data made it easier to understand where input was accepted and how the application responded under insecure conditions.
 
 **Mitigation notes**
 
+- **SQL Injection mitigation:** Use parameterized queries or prepared statements, validate server-side input, avoid building SQL statements directly from user data, and apply least-privilege database permissions.
 - **XSS mitigation:** Validate and sanitize user input, apply output encoding, use secure templating practices, and consider Content Security Policy (CSP) to reduce the impact of injected scripts.
 - **CSRF mitigation:** Use anti-CSRF tokens, enforce same-site cookie protections where appropriate, verify request origin, and require re-authentication or confirmation for sensitive actions.
 - **General secure development practices:** Validate input on the server side, apply least privilege, review authentication and session handling, and test regularly with security tools.
@@ -159,28 +160,40 @@ OWASP ZAP helped support this analysis by showing the HTTP messages associated w
 
 ![Figure 8: OWASP ZAP showing the WebGoat target and captured traffic during testing.](screenshots/task2-zap-overview.jpg)
 
-**Figure 9: WebGoat Cross-Site Scripting lesson showing user-controlled input used for XSS testing.**
+**Figure 9: WebGoat SQL Injection reference or guidance page used during the lesson.**
 
-![Figure 9: WebGoat Cross-Site Scripting lesson showing user-controlled input used for XSS testing.](screenshots/task2-xss-input.jpg)
+![Figure 9: WebGoat SQL Injection reference or guidance page used during the lesson.](screenshots/task2-sql-reference.jpg)
 
-**Figure 10: OWASP ZAP response view providing evidence related to the XSS lesson interaction.**
+**Figure 10: WebGoat SQL Injection lesson interface used to test unsafe input handling.**
 
-![Figure 10: OWASP ZAP response view providing evidence related to the XSS lesson interaction.](screenshots/task2-xss-zap-evidence.jpg)
+![Figure 10: WebGoat SQL Injection lesson interface used to test unsafe input handling.](screenshots/task2-sql-lesson.jpg)
 
-**Figure 11: WebGoat Cross-Site Request Forgery lesson page used during CSRF testing.**
+**Figure 11: SQL Injection payload or login-bypass style input demonstrated in the lab environment.**
 
-![Figure 11: WebGoat Cross-Site Request Forgery lesson page used during CSRF testing.](screenshots/task2-csrf-lesson.jpg)
+![Figure 11: SQL Injection payload or login-bypass style input demonstrated in the lab environment.](screenshots/task2-sql-payload.jpg)
 
-**Figure 12: Forged HTML form example used to demonstrate the CSRF concept in the lab environment.**
+**Figure 12: WebGoat Cross-Site Scripting lesson showing user-controlled input used for XSS testing.**
 
-![Figure 12: Forged HTML form example used to demonstrate the CSRF concept in the lab environment.](screenshots/task2-csrf-form.jpg)
+![Figure 12: WebGoat Cross-Site Scripting lesson showing user-controlled input used for XSS testing.](screenshots/task2-xss-input.jpg)
+
+**Figure 13: OWASP ZAP response view providing evidence related to the XSS lesson interaction.**
+
+![Figure 13: OWASP ZAP response view providing evidence related to the XSS lesson interaction.](screenshots/task2-xss-zap-evidence.jpg)
+
+**Figure 14: WebGoat Cross-Site Request Forgery lesson page used during CSRF testing.**
+
+![Figure 14: WebGoat Cross-Site Request Forgery lesson page used during CSRF testing.](screenshots/task2-csrf-lesson.jpg)
+
+**Figure 15: Forged HTML form example used to demonstrate the CSRF concept in the lab environment.**
+
+![Figure 15: Forged HTML form example used to demonstrate the CSRF concept in the lab environment.](screenshots/task2-csrf-form.jpg)
 
 **Results and outcomes**
 
 - Built practical familiarity with core web application vulnerabilities.
 - Learned how security tools can assist with identifying and understanding flaws.
 - Improved the ability to explain risk and recommend mitigations.
-- Gained clearer practical understanding of XSS and CSRF through direct lab interaction and proxy observation.
+- Gained clearer practical understanding of SQL Injection, XSS, and CSRF through direct lab interaction and proxy observation.
 
 ### 2.3 Task 3: LinkedIn Profile Engagement
 
