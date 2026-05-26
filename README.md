@@ -1,52 +1,84 @@
 # Cybersecurity Internship Report
 
-This repository contains my cybersecurity internship report and supporting materials prepared during practical learning tasks focused on network security, web application security, and professional engagement.
+![Type](https://img.shields.io/badge/Type-Internship%20Report-orange?style=for-the-badge&logo=shield)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
+![Author](https://img.shields.io/badge/Author-Rasaq%20Ayomide-blue?style=for-the-badge)
+
+> A comprehensive internship report documenting practical cybersecurity tasks completed during an industry placement — covering network security, web application security, and professional engagement.
+
+---
+
+## Overview
+
+This repository documents the hands-on cybersecurity work completed during my internship. Each task reflects real-world security concepts applied in controlled lab environments, with detailed notes, findings, and reflections.
+
+---
 
 ## Contents
 
-- `internship/report.md` — main internship report
-- `internship/report-preview.html` — HTML preview version of the report
-- `internship/task1-network-security.md` — Task 1 working notes
-- `internship/task2-webapp-security.md` — Task 2 working notes
-- `internship/task3-linkedin-engagement.md` — Task 3 working notes
-- `internship/screenshots/` — screenshots referenced in the report
+| File / Folder | Description |
+|---------------|-------------|
+| `internship/report.md` | Main internship report |
+| `internship/report-preview.html` | Browser-friendly HTML version of the report |
+| `internship/task1-network-security.md` | Task 1 working notes — Network Security Basics |
+| `internship/task2-webapp-security.md` | Task 2 working notes — Web Application Security |
+| `internship/task3-linkedin-engagement.md` | Task 3 working notes — Professional Engagement |
+| `internship/screenshots/` | Supporting screenshots referenced in the report |
+
+---
 
 ## Tasks Covered
 
-### Task 1: Introduction to Network Security Basics
-- Research on common network threats
-- Basic firewall/security measures
-- Wireshark traffic capture and protocol analysis
+### Task 1 — Network Security Basics
+- Research on common network-based threats
+- Firewall configuration and traffic filtering with UFW
+- Wireshark packet capture and protocol analysis
+- Identification of suspicious traffic patterns
 
-### Task 2: Introduction to Web Application Security
-- WebGoat vulnerable lab environment
-- OWASP ZAP for inspection and analysis
-- SQL Injection, XSS, and CSRF examples
+### Task 2 — Web Application Security
+- Setting up and testing WebGoat vulnerable lab environment
+- Web traffic inspection and analysis using OWASP ZAP
+- Hands-on testing for SQL Injection, XSS, and CSRF vulnerabilities
+- Documenting findings and recommended mitigations
 
-### Task 3: LinkedIn Profile Engagement
-- Following the Redynox LinkedIn page
-- Sharing an internship-related post
-- Professional engagement around cybersecurity topics
+### Task 3 — Professional Engagement
+- Following Redynox on LinkedIn
+- Sharing an internship-related post on professional growth in cybersecurity
+- Engaging with the cybersecurity community
+
+---
 
 ## Tools Used
 
-- Parrot OS
-- UFW
-- Wireshark
-- WebGoat
-- OWASP ZAP
-- LinkedIn
+| Tool | Purpose |
+|------|---------|
+| Parrot OS | Security-focused Linux environment |
+| UFW | Firewall configuration and rule management |
+| Wireshark | Network traffic capture and packet analysis |
+| WebGoat | Intentionally vulnerable web application for practice |
+| OWASP ZAP | Web application vulnerability scanning and proxying |
+| LinkedIn | Professional networking and engagement |
 
-## Notes
+---
 
-This repository is intended to document internship learning activities and report-writing work. The security testing described here was performed in controlled or intentionally vulnerable environments for educational purposes.
+## Key Learnings
 
-## Report Preview
+- Practical application of network security fundamentals
+- Web application vulnerability identification and exploitation in a lab setting
+- Importance of documentation and professional communication in security work
+- Real-world workflow for security testing and reporting
 
-To read the report directly, open:
+---
 
-- `internship/report.md`
+## Disclaimer
 
-For a browser-friendly version, open:
+> All security testing documented in this report was performed in controlled or intentionally vulnerable environments (WebGoat, local lab) for educational purposes only. No unauthorized systems were accessed.
 
-- `internship/report-preview.html`
+---
+
+## Author
+
+**Rasaq Ayomide**
+Security Researcher | Penetration Tester | AppSec Analyst
+- GitHub: [@Calm-Ay](https://github.com/Calm-Ay)
+- Email: ayomiderasq6@gmail.com
